@@ -1,0 +1,6 @@
+{
+  "name": "MediLens AI — Smart Prescription & Medicine Safety Copilot",
+  "description": "Turn confusing prescriptions and medicine boxes into a clear Morning, Afternoon, and Night routine with drug interaction safety checks and English/Urdu voice guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
